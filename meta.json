@@ -1,0 +1,13 @@
+{
+ "status": "ok",
+ "endpoint": "https://data-api.binance.vision",
+ "built_at": "2026-12-12T14:55:41.266496+00:00",
+ "last_daily_close": "2026-12-11",
+ "symbols": 277,
+ "rows": {
+  "1d": 338920,
+  "4h": 2033511,
+  "15m": 15519907
+ },
+ "fifteen_min_days": 730
+}
