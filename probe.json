@@ -1,0 +1,13 @@
+{
+ "at": "2026-12-26T10:10:34.766503+00:00",
+ "result": {
+  "https://data-api.binance.vision": {
+   "status": 200,
+   "body": "[[1798156800000,\"49212.94000000\",\"50704.68000000\",\"49100.00000000\",\"49907.12000000\",\"23880.16485000\",1798243199999,\"1189139814.55774880\",4040672,\"12409.07628000\",\"617940141.70972020\",\"0\"],[17982432000"
+  },
+  "https://api.binance.com": {
+   "status": 451,
+   "body": "{\n  \"code\": 0,\n  \"msg\": \"Service unavailable from a restricted location according to 'b. Eligibility' in https://www.binance.com/en/terms. Please contact customer service if you believe you received t"
+  }
+ }
+}
